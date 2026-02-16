@@ -60,7 +60,6 @@ dotix-job-scheduler
 
 ### 1. Clone repository
 
-```bash
 git clone <your-repo-url>
 cd dotix-job-scheduler
 2. Backend Setup
